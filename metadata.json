@@ -1,0 +1,6 @@
+{
+  "name": "ClipPocket",
+  "description": "Ad-free direct video and audio downloader PWA with offline playback and queue management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
